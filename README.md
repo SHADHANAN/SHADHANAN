@@ -1,5 +1,4 @@
 <h1 align="center">
-  <img src="https://api.iconify.design/lucide:mouse-pointer-2.svg" width="14" alt="cursor" />
   Hey, I'm <strong>SHADHANAN_S</strong>
 </h1>
 
@@ -95,32 +94,6 @@
 
 </p>
 --- -->
-
-## 📈 Activity Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SHADHANAN&theme=tokyo-night&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="![Uploading image.png…]()
-&theme=tokyo-night&hide_border=true"/>
-
-</p>
----
-
-## 🐍 Snake Contribution Graph
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/SHADHANAN/SHADHANAN/output/github-contribution-grid-snake.gif" alt="Snake Contribution Graph" width="100%"/>
-
-</p>
-
----
 
 ## 🌐 Connect with Me
 
