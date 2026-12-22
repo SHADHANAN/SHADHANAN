@@ -69,15 +69,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=SHADHANAN&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=SHADHANAN&theme=tokyonight" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="./github-metrics.svg" alt="GitHub Metrics" />
+  <img src="./userstats.svg" alt="GitHub Statistics" />
 </p>
 
 ---
