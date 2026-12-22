@@ -75,6 +75,11 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=SHADHANAN&theme=tokyonight" alt="GitHub Streak" />
 </p>
+
+<p align="center">
+  <img src="./github-metrics.svg" alt="GitHub Metrics" />
+</p>
+
 ---
 
 ## 🏆 Achievements
