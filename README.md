@@ -60,6 +60,14 @@
 <img width="250" height="250" alt="image" src="https://github.com/user-attachments/assets/79a26844-c3d1-4a45-8cde-5e6b1a0815d4" />
 
 </p>
+
+
+## LeetCode Stats 🔥
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/SHADHANAN?theme=dark&font=Baloo&ext=heatmap)
+
+[![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-orange?logo=leetcode)](https://leetcode.com/u/YOUR_LEETCODE_USERNAME/)
+
 --- -->
 
 ## 🌐 Connect with Me
