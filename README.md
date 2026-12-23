@@ -31,15 +31,54 @@
 ---
 
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 💻 Passionate about software development
-- 🌱 Currently learning modern technologies
-- 🎯 Focused on writing clean and efficient code
-- 🤝 Open to collaboration on interesting projects
-- ⚡ Love solving real-world problems
+<p align="center">
+  I'm <b>SHADHANAN_S</b> — an aspiring AI Engineer passionate about
+  transforming innovative ideas into intelligent solutions.
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <h3>🧠 AI & Innovation</h3>
+      Exploring Machine Learning, Deep Learning,
+      Generative AI and Agentic AI.
+    </td>
+    <td align="center" width="50%">
+      <h3>💻 Problem Solving</h3>
+      Strengthening Python, DSA and analytical
+      thinking through consistent practice.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <h3>🚀 Projects</h3>
+      Building practical applications that
+      address real-world challenges.
+    </td>
+    <td align="center" width="50%">
+      <h3>🤝 Collaboration</h3>
+      Open to innovative ideas, teamwork
+      and learning opportunities.
+    </td>
+  </tr>
+</table>
+
+### 🚀 Projects & Innovations
+
+- 🔥 **Fire Detection** — Computer vision-based fire detection.
+- 🎯 **SkillOrbit** — AI-powered placement readiness platform.
+- 🏥 **MediCare AI** — Multi-agent healthcare assistant.
+- 📄 **AdmiExtract** — Python-based document extraction project.
+
+<p align="center">
+  <i>"Learn continuously. Build fearlessly. Improve every day."</i>
+</p>
 
 ---
+
+
 
 ## 🛠️ Tech Stack
 
