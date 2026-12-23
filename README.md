@@ -1,6 +1,10 @@
-<h1 align="center">
-  👋 Hey, I'm <span style="color:#58A6FF;">SHADHANAN_S</span>
-</h1>
+<!-- ============================================================ -->
+<!-- 1. ANIMATED INTRO -->
+<!-- ============================================================ -->
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:00FFB3,35:00D2FF,70:7B61FF,100:FF4ECD&amp;height=240&amp;width=100%&amp;section=header&amp;text=Shadhanan%20S&amp;fontSize=58&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=36&amp;desc=Aspiring%20AI%20ML%20Developer&amp;descAlignY=58&amp;descSize=22" />
+</div>
 
 <p align="center">
   <b>Turning ideas into intelligent solutions.</b>
@@ -17,7 +21,12 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-blue?style=flat-square" />
   <img src="https://img.shields.io/badge/Passion-Problem%20Solving-purple?style=flat-square" />
+  
 </p>
+<P align="center">
+  
+<img src="https://komarev.com/ghpvc/?username=SHADHANAN&label=Profile%20Visitors&color=8E2DE2&style=for-the-badge" />
+</P>
 
 ---
 
@@ -130,8 +139,6 @@
 ---
 
 <p align="center">Thanks for visiting! 💙</p>
-
-<p align="center"><img src="https://komarev.com/ghpvc/?username=SHADHANAN&style=for-the-badge&color=0e75b6" /></p>
 
 
 </div>
