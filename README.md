@@ -46,7 +46,7 @@
 ### Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=c,python,java,js,ts" />
+<img src="https://skillicons.dev/icons?i=python,java,js,ts" />
 </p>
 
 ### Frontend
@@ -58,7 +58,7 @@
 ### Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase" />
+<img src="https://skillicons.dev/icons?i=nodejs,mongodb,mysql,firebase" />
 </p>
 
 ### Tools
