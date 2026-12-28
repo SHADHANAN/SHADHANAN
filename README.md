@@ -155,7 +155,7 @@
   </a>
   &nbsp;&nbsp;&nbsp;
 
-  <a href="https://linkedin.com/in/SHADHANAN" target="_blank">
+  <a href="https://linkedin.com/in/shadhanan-s-773b62392" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" width="55" height="55" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;&nbsp;
