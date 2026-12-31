@@ -177,7 +177,7 @@
 
 ---
 
-<p align="center">Thanks for visiting! 💙</p>
+<p align="center">Thanks for visiting!! 💙</p>
 
 
 </div>
